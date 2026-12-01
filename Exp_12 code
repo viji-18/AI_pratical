@@ -1,0 +1,44 @@
+----- TECHNICAL CONTENT AND PYTHON PROGRAM GENERATION -----
+
+Task ID: T01 | Topic: CSV Data Analysis
+Topic: CSV Data Analysis
+Audience: Data Science Students
+Task: Compute the average of a numeric column from a CSV file.
+Requirements: Handle missing columns and non-numeric values safely.
+Approach: validate inputs, process data and present a clear result.
+Saved: t01.py and t01_notes.txt
+
+Task ID: T02 | Topic: Temperature Conversion
+Topic: Temperature Conversion
+Audience: Beginner Python Learners
+Task: Convert a temperature value from Celsius to Fahrenheit.
+Requirements: Validate numeric input and round result to 2 decimal places.
+Approach: validate inputs, process data and present a clear result.
+Saved: t02.py and t02_notes.txt
+
+Task ID: T03 | Topic: Password Validation
+Topic: Password Validation
+Audience: Web Security Trainees
+Task: Validate password strength against standard security rules.
+Requirements: Check length, uppercase, lowercase, digits, and symbols.
+Approach: validate inputs, process data and present a clear result.
+Saved: t03.py and t03_notes.txt
+
+Task ID: T04 | Topic: List Statistics
+Topic: List Statistics
+Audience: First-Year Engineering Students
+Task: Find minimum, maximum, and range from a list of numbers.
+Requirements: Raise an error if the input list is empty.
+Approach: validate inputs, process data and present a clear result.
+Saved: t04.py and t04_notes.txt
+
+Task ID: T05 | Topic: Text Analysis
+Topic: Text Analysis
+Audience: NLP Beginners
+Task: Count total and unique words after removing punctuation.
+Requirements: Ignore case and punctuation marks.
+Approach: validate inputs, process data and present a clear result.
+Saved: t05.py and t05_notes.txt
+
+Total generated files: 10
+Template-based generation completed. No external LLM is called.
